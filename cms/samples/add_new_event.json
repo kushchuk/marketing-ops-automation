@@ -1,0 +1,10 @@
+{
+  "edits": [
+    {
+      "op": "insert_before",
+      "anchor": "<p><strong>CONGRESS OF LABORATORY MEDICINE 2025</strong></p>",
+      "text": "<p><strong>EUROPEAN DIAGNOSTICS FORUM 2026</strong></p><p><a target=\"_blank\" href=\"https://www.example.com/files/poster-e-2026.pdf\">Long-term stability of a reference material</a></p>\n",
+      "note": "new event at the top, newest first"
+    }
+  ]
+}

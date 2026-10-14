@@ -1,0 +1,8 @@
+flow,system,to,from,reply_to,subject,owner,change_in,status
+Order placed (customer confirmation),webstore,customer,orders@shop.example.com,sales@example.com,Your order {number},Sales,admin,ok
+Order placed (internal copy),webstore,sales-team@example.com,orders@shop.example.com,customer,New order {number},Sales,admin,changed
+Quote request form,website,leads@example.com,noreply@example.com,customer,Quote request from {company},Sales,admin,ok
+Sample request form,website,leads@example.com,noreply@example.com,customer,Sample request from {company},Sales,code,change proposed
+New account registered,webstore,former.employee@example.com,noreply@shop.example.com,noreply@vendor-domain.example,New registration,Sales,admin,changed
+Account approved,webstore,customer,noreply@shop.example.com,support@vendor-domain.example,Your account is approved,Sales,code,waiting for sign-off
+Newsletter sign-up,website,marketing@example.com,noreply@example.com,—,New subscriber,Marketing,admin,ok
