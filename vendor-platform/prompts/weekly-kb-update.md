@@ -18,7 +18,7 @@ Weekly update of the <Platform> knowledge base for <owner> (<role>; not a develo
    Read each relevant email in full.
 3. For each new fact about how the platform, its emails or forms, payments, price lists, search, hosting, budget or ways of working are set up:
    - add it to the matching section, with the ticket number or sender and the date, in the document's existing style;
-   - record only what <Vendor> (or <CRM partner>, for its section) actually stated. Anything else goes under a clearly labelled "Our observation";
+   - record only what <Vendor> (or <CRM partner>, for its section) actually stated. Anything else goes under a clearly labeled "Our observation";
    - if it answers an item under "Open questions", tick that item and put the answer in its section;
    - add a row to the Sources table (newest first).
    Never delete or rewrite text other people wrote; add beside it. If nothing new arrived, change nothing.

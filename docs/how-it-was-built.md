@@ -5,10 +5,10 @@
 | I did | Claude (Anthropic) did, under my direction |
 |---|---|
 | Mapped the manual publishing workflow, step by step | Proposed which steps could be scripted and in what order |
-| Decided what to automate and what stays human (visual QA, filing decisions) | Wrote the InDesign scripts, the flow design, the page tool and the reorganisation script |
+| Decided what to automate and what stays human (visual QA, filing decisions) | Wrote the InDesign scripts, the flow design, the page tool and the reorganization script |
 | Set the safety rules before any script touched shared folders | Built the safety rules into each script |
 | Tested each script on real documents and deployed it | Diagnosed platform quirks and fixed them |
-| Set the house rules the scripts apply (italics, reference style, card formatting) | Wrote the tests and generalised everything for this repository |
+| Set the house rules the scripts apply (italics, reference style, card formatting) | Wrote the tests and generalized everything for this repository |
 
 ## Platform quirks worth knowing
 
@@ -16,7 +16,7 @@
 - **`itemByName()` doesn't look inside style groups.** Search the groups recursively.
 - **Some InDesign properties go stale.** A font family read off a character range can come back empty. Read it from one concrete character, and turn values into plain strings and numbers before the source document closes.
 - **Word imports keep local formatting** on top of the mapped styles. Clear overrides first, or the next step reads the wrong font.
-- **The CMS editor sanitises on view, not on save.** Inline styles survive if the HTML is pasted in code view and saved immediately; opening the rich-text view strips them.
+- **The CMS editor sanitizes on view, not on save.** Inline styles survive if the HTML is pasted in code view and saved immediately; opening the rich-text view strips them.
 - **European Excel saves CSV with semicolons.** Detect the delimiter instead of assuming one.
 
 ## Working method

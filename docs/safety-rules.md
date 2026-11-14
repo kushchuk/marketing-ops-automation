@@ -12,7 +12,7 @@ These rules were written down **before** any script that touches shared folders 
 | 6 | **Read it before running it.** A script that touches shared folders gets a line-by-line walk-through in plain language before its first real use | You don't have to write the code to understand what it will do |
 | 7 | **Test on fake data first.** Build a copy of the real structure with dummy files, and run against that | The real files are never the test |
 | 8 | **Ambiguity goes to a person.** When a rule can't decide, the item is left where it is and listed | A wrong guess is worse than a short to-do list |
-| 9 | **Visual QA stays human.** Exported PDFs are always checked by eye before publishing | It is judgement, and it's where errors are actually caught |
+| 9 | **Visual QA stays human.** Exported PDFs are always checked by eye before publishing | It is judgment, and it's where errors are actually caught |
 
 ## What the rules look like in the code
 

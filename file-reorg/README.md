@@ -1,4 +1,4 @@
-# safe-reorg.ps1: reorganise an asset library without losing anything
+# safe-reorg.ps1: reorganize an asset library without losing anything
 
 A shared design-asset folder grows for years: built by different people, legacy and live material mixed, the same files in three places. This script restructures it in four phases, following rules kept in a separate config file.
 

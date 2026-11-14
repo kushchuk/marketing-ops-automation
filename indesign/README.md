@@ -45,15 +45,15 @@ After visual checking, it saves and closes the document and writes a one-click `
 Scientists send Word files with their own formatting. After placing one with style mapping, this script:
 1. **clears Word's leftover local formatting** on the body and heading paragraphs, so the template's styles win;
 2. **flags stray captions:** a "Figure 3." or "Table 2." paragraph that landed in the body style is set to no style, so it stands out. A sentence that merely mentions a figure is left alone: only a real caption has a period right after the number;
-3. **italicises *in vitro*, *in vivo* and *E. coli*** (and their spelling variants), in the weight the text already has: bold stays bold italic. It looks the italic up among the fonts actually installed, and if none matches, it reports the phrase instead of guessing;
+3. **italicizes *in vitro*, *in vivo* and *E. coli*** (and their spelling variants), in the weight the text already has: bold stays bold italic. It looks the italic up among the fonts actually installed, and if none matches, it reports the phrase instead of guessing;
 4. **puts a 0.5 pt black stroke** on every table and every frame with a placed image.
 
 **Needs** the paragraph style names set at the top. It finds them even inside style groups.
 
-**Out of scope on purpose:** colours, master pages, titles, caption text and position, building tables, placing images. It reports a summary of everything it did.
+**Out of scope on purpose:** colors, master pages, titles, caption text and position, building tables, placing images. It reports a summary of everything it did.
 
 ### `reference-formatting.jsx`: reference list to house style
-Select the reference list and run it. It applies a regular character style to each reference, then bolds the first one or two personal authors and sets *et al.* in bold italic. It recognises organisation authors ("World Health Organization.") and typed numbering, and skips the "References" heading.
+Select the reference list and run it. It applies a regular character style to each reference, then bolds the first one or two personal authors and sets *et al.* in bold italic. It recognizes organization authors ("World Health Organization.") and typed numbering, and skips the "References" heading.
 
 **Needs** three character styles in one style group; the names are at the top of the script.
 

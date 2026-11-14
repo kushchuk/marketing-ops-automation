@@ -5,7 +5,7 @@
 | InDesign scripts | Five scripts **deployed and in use** |
 | Power Automate flow | **Live:** SharePoint updated in place, announcement posted |
 | Page editing tool | **In use** for long CMS pages; every edit verified |
-| Asset reorganisation | **Designed and tested** on a full replica of the library; **not yet run** on the real folders |
+| Asset reorganization | **Designed and tested** on a full replica of the library; **not yet run** on the real folders |
 | Time per document update | **Not much shorter yet** |
 
 ## Why "not much faster" is still worth it

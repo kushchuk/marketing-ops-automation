@@ -20,7 +20,7 @@ The corporate PowerPoint template had **26 layouts**, but **20 were near-identic
 ## Decisions worth copying
 
 - **Numbered layout names**, so PowerPoint's layout picker shows them in a sensible order.
-- **Colour follows the subject:** theme colours are tied to clinical areas, not chosen for decoration.
+- **Color follows the subject:** theme colors are tied to clinical areas, not chosen for decoration.
 - **A layout guide** in which every layout is filled in with an example, so people can see what each one is for.
 - **A deck-building AI skill** that knows the layouts. You give it a document or notes, and it builds slides on the right layouts.
 - **Shared as a ready-made asset** with step-by-step instructions to install the skill, rather than as a file in an email.

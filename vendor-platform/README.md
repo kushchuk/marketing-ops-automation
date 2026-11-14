@@ -12,7 +12,7 @@ This repository holds the method:
 
 *Part of [marketing-ops-automation](../README.md). Run the commands below from inside this `vendor-platform` folder.*
 
-> **Generalised for publication.** No platform, vendor, people, addresses or figures from the real setup are included. The sample data is fictional.
+> **Generalized for publication.** No platform, vendor, people, addresses or figures from the real setup are included. The sample data is fictional.
 
 ## What's inside
 
@@ -24,7 +24,7 @@ This repository holds the method:
 | [`templates/knowledge-base-template.md`](templates/knowledge-base-template.md) | Ready-to-fill structure with example entries |
 | [`templates/email-flow-map.csv`](templates/email-flow-map.csv) | The map's columns, with fictional rows |
 | [`prompts/weekly-kb-update.md`](prompts/weekly-kb-update.md) | The weekly scheduled-task prompt, plus the vendor-communication rules |
-| [`scripts/compare_catalogue.py`](scripts/compare_catalogue.py) | Staging catalogue vs price sheet, in code |
+| [`scripts/compare_catalogue.py`](scripts/compare_catalogue.py) | Staging catalog vs price sheet, in code |
 
 ## What it did on the real platform
 
