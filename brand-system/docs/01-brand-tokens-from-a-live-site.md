@@ -14,7 +14,7 @@ Campaign pages were built in an AI app builder, outside the company's CMS. They 
 
 ## What the measurement found
 
-On the real site, **16 third-level and 24 fourth-level headings on the webstore rendered in Times New Roman.** Their font wasn't loaded, and there was no fallback stack. Nobody had noticed, because the brand book says which font to use, not which font the browser actually shows.
+On the real site, **16 third-level and 24 fourth-level headings on the webstore fell back to a default system font.** Their web font wasn't loading, and there was no fallback stack. It's an easy one to miss: a brand book says which font to use, not which font the browser ends up showing.
 
 The fictional demo page in `samples/` has the same kind of bug, and the script reports it:
 

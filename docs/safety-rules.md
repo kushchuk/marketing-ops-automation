@@ -16,7 +16,6 @@ These rules were written down **before** any script that touches shared folders 
 
 ## What the rules look like in the code
 
-- `safe-reorg.ps1`: `-Execute` switch (1), allowed-roots check (2), quarantine folder (3), collision skip (4), log file (5), the test suite on a fake tree (7), `REVIEW` rows (8).
 - `export-pdf-versions.jsx`: lists what it will create and delete and waits for OK (1); stops before creating anything if a preset is missing, and deletes nothing if an export fails.
 - `move-to-published.jsx`: stops if the destination already has a folder with that name (4).
 - `business-card-format-sync.jsx`: skips and reports a file whose structure it can't identify (8); reports text changes separately from formatting (5).
@@ -26,7 +25,6 @@ These rules were written down **before** any script that touches shared folders 
 
 On a locked-down work laptop, some normal routes are blocked: scripting hosts (VBScript) and some ways for InDesign to start other programs. The tools here work within that:
 - a batch file the person double-clicks;
-- Power Automate, which is already licensed;
-- PowerShell run for one window only.
+- Power Automate, which is already licensed.
 
 These are workarounds that stay inside the rules, not attempts to get around security.

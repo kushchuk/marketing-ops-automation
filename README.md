@@ -11,7 +11,6 @@ This repository holds the tools I built for that, with Claude writing the code u
 | [`indesign/`](indesign/) | Five InDesign scripts: four PDF versions in one click, filing, Word-import clean-up, reference formatting, business-card formatting sync | **Deployed, in use** |
 | [`power-automate/`](power-automate/) | A flow that uploads the finished PDF to SharePoint, replacing the old version, and announces it in Teams | **Live** |
 | [`cms/`](cms/) | `page_tool.py`: edits a CMS page's HTML without retyping it, and proves nothing else changed | **In use** |
-| [`file-reorg/`](file-reorg/) | `safe-reorg.ps1`: reorganizes a design-asset library in phases, dry run first, never deletes | Tested on a full replica; **not yet run on the real folders** |
 | [`vendor-platform/`](vendor-platform/) | Running an agency-built website and webstore in-house: a sourced knowledge base kept current by a weekly AI task, an email-flow map, a staging acceptance-test playbook | **In use** |
 | [`brand-system/`](brand-system/) | Brand tokens measured from the live site for pages built outside the CMS, and a presentation template rebuild | Token reference **built**; template shared, **one user so far** |
 
@@ -38,8 +37,7 @@ finished ─► export-pdf-versions.jsx ─► 4 PDFs, named
 - **Rules applied the same way every time.** Latin terms italicized in the right weight, stray captions flagged, references formatted to the house style, business cards brought back in line with the template.
 - **Not much faster per document yet.** One document update with the scripts doesn't take much less time than before. The win so far is consistency and fewer chances for a slip, not speed. See [docs/results.md](docs/results.md).
 - **The platform knowledge came back in-house.** About 600 agency tickets from 10 years became a sourced knowledge base; 22 automated email flows were mapped and 7 settings changed in admin without a development ticket. Details in [vendor-platform/](vendor-platform/).
-- **A brand bug nobody had noticed.** Measuring the live site found headings rendering in Times New Roman because their font never loaded. Details in [brand-system/](brand-system/).
-- **A bug caught before it ran.** Building the tests for this repository showed that the first version of the reorganization script would have put folders one level too deep (`Brand/Logos/Logos`). It had not been run on the real folders yet; it's fixed here, and a fixed in-house version was handed over.
+- **A font fallback caught by measuring.** Measuring the live site showed some webstore headings falling back to a default system font, because their web font wasn't loading. Details in [brand-system/](brand-system/).
 
 ## Safety first
 
@@ -47,16 +45,15 @@ Everything that touches files follows the same rules: dry run by default, one ex
 
 ## Run the tests
 
-You need Python 3.9+ for the Python tools and PowerShell (Windows PowerShell 5.1 or PowerShell 7) for the file tool. Nothing here touches real files.
+You need Python 3.9+. Nothing here touches real files.
 
 ```bash
 python3 -m unittest discover cms/tests                  # 5 tests
-pwsh -File file-reorg/tests/test-safe-reorg.ps1        # 25 checks on a fake folder tree
 python3 -m unittest discover vendor-platform/tests      # 3 tests
 python3 -m unittest discover brand-system/tests         # 6 tests, no browser needed
 ```
 
-On Windows, use `python` instead of `python3`, and `powershell` instead of `pwsh` if PowerShell 7 isn't installed.
+On Windows, use `python` instead of `python3`.
 
 The InDesign scripts run only inside InDesign. [indesign/README.md](indesign/README.md) says how to install them and what each one needs.
 

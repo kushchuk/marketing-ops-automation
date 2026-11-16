@@ -2,10 +2,7 @@
 
 ## The situation
 
-Every website and webstore form ended up as a CRM lead through one mailbox. Beyond that, nobody had the full picture:
-- Sales saw webstore mail in a shared inbox without knowing why;
-- some order emails still went to people who had left;
-- replies went to a domain the company didn't own.
+Every website and webstore form ended up as a CRM lead through one mailbox. Beyond that, the picture was spread across ten years of agency tickets: which emails the platform sent, to whom, and where replies went had never been written down in one place.
 
 ## The method
 

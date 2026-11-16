@@ -5,7 +5,7 @@
 | I did | Claude (Anthropic) did, under my direction |
 |---|---|
 | Mapped the manual publishing workflow, step by step | Proposed which steps could be scripted and in what order |
-| Decided what to automate and what stays human (visual QA, filing decisions) | Wrote the InDesign scripts, the flow design, the page tool and the reorganization script |
+| Decided what to automate and what stays human (visual QA, filing decisions) | Wrote the InDesign scripts, the flow design and the page tool |
 | Set the safety rules before any script touched shared folders | Built the safety rules into each script |
 | Tested each script on real documents and deployed it | Diagnosed platform quirks and fixed them |
 | Set the house rules the scripts apply (italics, reference style, card formatting) | Wrote the tests and generalized everything for this repository |

@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| [1. Brand tokens from a live site](docs/01-brand-tokens-from-a-live-site.md) | Measure the computed styles at three widths, write a token block, list deliberate departures, check contrast. On the real site it found headings rendering in Times New Roman |
+| [1. Brand tokens from a live site](docs/01-brand-tokens-from-a-live-site.md) | Measure the computed styles at three widths, write a token block, list deliberate departures, check contrast. On the real site it found headings falling back to a default font |
 | [2. Presentation template rebuild](docs/02-presentation-template-rebuild.md) | 26 → 20 layouts, 3.5 → 1.2 MB, 8 new content layouts, a filled-in layout guide and a deck-building AI skill. Adoption honestly reported: one user so far |
 | [`scripts/measure_tokens.py`](scripts/measure_tokens.py) | URL or HTML file → `tokens.css`, `tokens.json`, WCAG contrast and font-fallback warnings |
 

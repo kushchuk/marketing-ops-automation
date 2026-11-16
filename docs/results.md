@@ -5,7 +5,6 @@
 | InDesign scripts | Five scripts **deployed and in use** |
 | Power Automate flow | **Live:** SharePoint updated in place, announcement posted |
 | Page editing tool | **In use** for long CMS pages; every edit verified |
-| Asset reorganization | **Designed and tested** on a full replica of the library; **not yet run** on the real folders |
 | Time per document update | **Not much shorter yet** |
 
 ## Why "not much faster" is still worth it
@@ -24,4 +23,4 @@ That's also how I'd pitch automation like this internally: on error rates and co
 
 - **Uploading to the websites** is the biggest remaining manual step per document. It waits on API access to the CMS.
 - **A change summary drafted from the old and new PDF.** Text extraction plus an image count, read by a person before posting.
-- **Moving the archive copies on the shared drive** with the same safety rules as `safe-reorg.ps1`.
+- **Moving the archive copies on the shared drive** with the same [safety rules](safety-rules.md).
